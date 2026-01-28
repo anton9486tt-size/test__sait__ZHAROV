@@ -1,0 +1,99 @@
+.header {
+    display: grid;
+    box-sizing: border-box;
+    grid-template-rows: 1fr 1fr 1fr;
+    background-image: linear-gradient(to top,black,gold,black); /* гридентный фон для общегог хедера */
+    height: 350px;
+    width: 1400px;
+    justify-content: center;
+    border: 5px solid #988A48;
+}
+
+.header__backround {   /* пытаюсь сделать гридиент , обводка под мену */
+    display: flex;
+    position: relative;
+    flex-direction: row;
+    justify-content: space-between;
+    background-position: center;
+    width: 1200px;
+    height: 150px;
+    background: linear-gradient(to top,#1a1a1a,#988A48,#1a1a1a); /* гридиентный фон для плашки , под меню */
+    margin: 100px 100px 0 100px;
+    border-radius: 50px;
+    border: 3px solid gold;
+}
+
+.header__menu {
+   display: flex;              /* не закончил , хотел выстроить их в колонку что похоже сделал не так */
+   flex-direction: column;     /* думаю сделать кнопки для навигации меню, с стеклянным цветом */     
+   margin-left: 100px;
+   margin-right: 100px;
+   align-content: space-between;
+}
+
+.header__item__menu {
+ 
+}
+
+.logo {
+    position: absolute;
+    justify-self: center;
+
+    margin-top: 65px;
+    width: 240px;
+    height: 240px;
+}
+
+.logo__image {
+    background-image: url('../images/logo.jpg');
+    border-radius: 50%;
+    width: 230px;
+    height: 230px;
+    background-size: cover;
+    margin-left: 5px;
+    margin-top: 5px;
+}
+
+.list__item {
+
+}
+
+.link__item {
+
+}
+
+
+.header__menu__right {
+
+}
+
+.list__menu__right {
+
+}
+
+.item__right {
+
+}
+
+.link__item {
+
+}
+
+.main {
+
+}
+.bakground {
+
+}
+
+.card__title {
+
+}
+
+.card__top {
+
+}
+
+.card__bottom {
+
+}

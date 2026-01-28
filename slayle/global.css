@@ -1,0 +1,46 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  outline: var(--debug); 
+}
+
+
+body {
+  width: 1400px;
+  margin: 0 auto;
+  font-family: sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+li,
+blockquote {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+}
+
+:root { 
+  --debug: 1px dashed red; 
+}
+
+img {
+  width: 100%;
+  max-height: auto;
+}
+
+
+button {
+  font: inherit;
+}

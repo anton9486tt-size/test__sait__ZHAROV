@@ -2,7 +2,7 @@
     display: grid;
     box-sizing: border-box;
     grid-template-rows: 1fr 1fr 1fr;
-    background-image: linear-gradient(to top,black,gold,black); /* градент фон для общегог хедера */
+    background-image: linear-gradient(to top,black,gold,black); /* градиент фон для общегог хедера */
     height: 350px;
     width: 1400px;
     justify-content: center;
@@ -36,7 +36,7 @@
 }
 
 .logo {
-    position: absolute;
+    position: absolute;             /* лого настроенно, если есть идеии можешь откоректировать!*/
     justify-self: center;
     margin-top: 65px;
     width: 240px;
@@ -44,7 +44,7 @@
 }
 
 .logo__image {
-    background-image: url('../images/logo.jpg');
+    background-image: url('../images/logo.jpg');        /* лого тоже установил, все ок */
     border-radius: 50%;
     width: 230px;
     height: 230px;
@@ -90,33 +90,39 @@
     background-size: cover;
     background-repeat: no-repeat;
     border: 3px solid gold;
-    width: 550px;
-    height: 1000px;
+    max-width: 2400px;
+    height: 2660px;
     justify-content: center;
+    position: relative;
 }
 
 .card__section {
-  
+    position: absolute;
+    width: 550px;
+
 }
 
-.card__title {
+.lots__card__title {
     text-align: center;
+    color: #f5f5f5;
+
 }
 
 .card__top__one {
-    background-image: url('../images/card_1.jpg');
+    background-image: url('../images/card_1.jpg');     /* -- не отображаются картинки, хз думаю что не так */
+    position: absolute;
 }
 
 .card__top__two {
-    background-image: url('../images/card__2.jpg');
+    background-image: url('../images/card__2.jpg');     /* -- не отображаются картинки, хз думаю что не так */
 }
 
 .card__top__three {
-    background-image: url('../images/card_3.jpg');
+    background-image: url('../images/card_3.jpg');      /* -- не отображаются картинки, хз думаю что не так */
 }
 
 .card__bottom__four {
-    background-image: url('../images/card__4.jpg');
+    background-image: url('../images/card__4.jpg');     /* -- не отображаются картинки, хз думаю что не так */
 }
 
 .card__bottom__five {

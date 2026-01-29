@@ -2,7 +2,7 @@
     display: grid;
     box-sizing: border-box;
     grid-template-rows: 1fr 1fr 1fr;
-    background-image: linear-gradient(to top,black,gold,black); /* гридентный фон для общегог хедера */
+    background-image: linear-gradient(to top,black,gold,black); /* градент фон для общегог хедера */
     height: 350px;
     width: 1400px;
     justify-content: center;
@@ -17,14 +17,14 @@
     background-position: center;
     width: 1200px;
     height: 150px;
-    background: linear-gradient(to top,#1a1a1a,#988A48,#1a1a1a); /* гридиентный фон для плашки , под меню */
+    background: linear-gradient(to top,#1a1a1a,#988A48,#1a1a1a); /* градиент фон для плашки , под меню */
     margin: 100px 100px 0 100px;
     border-radius: 50px;
     border: 3px solid gold;
 }
 
 .header__menu {
-   display: flex;              /* не закончил , хотел выстроить их в колонку что похоже сделал не так */
+   display: flex;              /* не закончил , хотел выстроить их в колонку, что то похоже сделал не так */
    flex-direction: column;     /* думаю сделать кнопки для навигации меню, с стеклянным цветом */     
    margin-left: 100px;
    margin-right: 100px;
@@ -38,7 +38,6 @@
 .logo {
     position: absolute;
     justify-self: center;
-
     margin-top: 65px;
     width: 240px;
     height: 240px;
@@ -80,20 +79,46 @@
 }
 
 .main {
-
+    border: 3px solid gold;
 }
-.bakground {
 
+.lots { 
+    display: flex;
+    max-width: 2400px;
+    max-height: 2660px;
+    background: linear-gradient(to top,#1a1a1a,#988A48,#1a1a1a );
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 3px solid gold;
+    width: 550px;
+    height: 1000px;
+    justify-content: center;
+}
+
+.card__section {
+  
 }
 
 .card__title {
-
+    text-align: center;
 }
 
-.card__top {
-
+.card__top__one {
+    background-image: url('../images/card_1.jpg');
 }
 
-.card__bottom {
+.card__top__two {
+    background-image: url('../images/card__2.jpg');
+}
+
+.card__top__three {
+    background-image: url('../images/card_3.jpg');
+}
+
+.card__bottom__four {
+    background-image: url('../images/card__4.jpg');
+}
+
+.card__bottom__five {
 
 }
